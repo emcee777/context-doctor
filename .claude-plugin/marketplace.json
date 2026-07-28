@@ -35,14 +35,3 @@
   ]
 }
 
-Replace `emcee777` with the public GitHub org or user at publish time. License field
-matches root `LICENSE` (MIT) — keep marketplace entry and root SPDX consistent.
-
-## Install blurb (for marketplace README / storefront)
-
-# Claude Code (after marketplace is public)
-/plugin marketplace add emcee777/context-doctor
-/plugin install context-doctor
-
-# Or: clone → copy into .claude/skills/context-doctor/
-# Or: zip with SKILL.md at root → claude.ai Settings → Features → Skills → Upload skill
