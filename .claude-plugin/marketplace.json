@@ -1,0 +1,48 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "context-doctor",
+  "owner": {
+    "name": "Matthew Chapin"
+  },
+  "metadata": {
+    "description": "Audit named durable-context surfaces and propose safe rightsizing for agent harnesses.",
+    "version": "0.1.0",
+    "homepage": "https://github.com/emcee777/context-doctor",
+    "repository": "https://github.com/emcee777/context-doctor"
+  },
+  "plugins": [
+    {
+      "name": "context-doctor",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Audit explicitly named durable-context surfaces (skills, CLAUDE.md/AGENTS.md, rules) and propose safe rightsizing. Use for rightsize, context audit, slim CLAUDE.md, skill bloat, or conflicting instructions. Finds contradictory pairs with file:line citations, scores a six-rule then→now rubric, flags progressive-disclosure splits, and emits proposed diffs only — never auto-edits. Hard rail: never remove safety, data-sovereignty/PII, auth, or verification discipline. No telemetry, no network calls.",
+      "category": "developer-tools",
+      "tags": [
+        "context",
+        "audit",
+        "rightsizing",
+        "claude-code",
+        "skills",
+        "agents-md",
+        "progressive-disclosure",
+        "prompt-engineering"
+      ],
+      "author": {
+        "name": "Matthew Chapin"
+      },
+      "license": "MIT"
+    }
+  ]
+}
+
+Replace `emcee777` with the public GitHub org or user at publish time. License field
+matches root `LICENSE` (MIT) — keep marketplace entry and root SPDX consistent.
+
+## Install blurb (for marketplace README / storefront)
+
+# Claude Code (after marketplace is public)
+/plugin marketplace add emcee777/context-doctor
+/plugin install context-doctor
+
+# Or: clone → copy into .claude/skills/context-doctor/
+# Or: zip with SKILL.md at root → claude.ai Settings → Features → Skills → Upload skill

@@ -45,11 +45,10 @@ commands (shape verified against public marketplace packs such as
 `freshtechbro/claudedesignskills`):
 
 ```text
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add emcee777/context-doctor
 /plugin install context-doctor
 ```
 
-Replace `<owner>/<repo>` with the published marketplace repository.
 
 ### claude.ai — zip upload
 
